@@ -33,3 +33,5 @@ From now on you can log into B as b from A as a without password:
 Put the public key in .ssh/authorized_keys2  
 Change the permissions of .ssh to 700  
 Change the permissions of .ssh/authorized_keys2 to 640  
+
+Source: http://www.linuxproblem.org/art_9.html

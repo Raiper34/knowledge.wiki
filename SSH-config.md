@@ -1,1 +1,0 @@
-Source: https://www.cyberciti.biz/faq/create-ssh-config-file-on-linux-unix/

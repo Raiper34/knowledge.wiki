@@ -1,4 +1,0 @@
-- Install every package without sudo
-- Setup permissions to allow install without sudo 
-- Install android studio, setup paths
-- Install grandle etc using apt-get
